@@ -34,14 +34,14 @@
        },
  Bookings: {
       2: {
-        check_in: 04/10/2020,
-        check_out: 04/17/2020,
+        checkIn: 04/10/2020,
+        checkOut: 04/17/2020,
         spotId: 1,
         guestId: 3
       },
       3: {
-        check_in: 11/20/2020,
-        check_out: 12/04/2020,
+        checkIn: 11/20/2020,
+        checkOut: 12/04/2020,
         spotId: 5,
         guestId: 22
       },
