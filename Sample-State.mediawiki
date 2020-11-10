@@ -4,7 +4,7 @@
         id: 1,
         price: 110,
         description: "Murray Hill East Suites",
-        address: "149 E 39th St, New York, NY 10016",
+        location: "149 E 39th St, New York, NY 10016",
         city: New York,
         country: USA,
         hostId: 7,
@@ -13,7 +13,7 @@
         id: 5, 
         price: 125,
         description: "Luxurious stay at Murray Hill,
-        address: "3222 E 39th St, New York, NY 10016",
+        location: "3222 E 39th St, New York, NY 10016",
         city: New York,
         country: USA,
         hostId: 8
