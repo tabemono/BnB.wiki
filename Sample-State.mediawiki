@@ -57,4 +57,4 @@
         rating: 5,
         authorId: 17,
         body: "Very nice and modern"
-      },
+      }
