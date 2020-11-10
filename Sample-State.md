@@ -1,4 +1,4 @@
-  entities: {
+  >entities: {
     Spots: {
       1: {
         id: 1,
@@ -58,3 +58,4 @@
         authorId: 17,
         body: "Very nice and modern"
       },
+<
