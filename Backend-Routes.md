@@ -16,8 +16,15 @@
 ## SPOTS/NAME MIGHT CHANGE
 * GET /api/spots - returns list of spots
 * GET /api/spots/:id - returns spot page
-* POST /api/spots - creates a spot
-* PATCH /api/spots/:id - edit a spot
+
+***
+## BOOKINGS/RESERVATIONS
+
+* GET /api/user/bookings - show bookings of a user
+* GET /api/user/bookings/:id - show specific booking
+* DELETE /api/user/bookings/:id - cancel a booking
+* POST /user/api/spots - hosts/create a spot
+* PATCH /user/api/spots/:id - edits a spot
 
 ***
 ## REVIEWS
