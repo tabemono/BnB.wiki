@@ -4,7 +4,7 @@
 Column Name|Data Type|Details
 -----------|---------|-------
 id|integer|not null, primary key
-username|string|not null, indexed, unique
+name|string|not null, indexed, 
 email|string|not null, indexed, unique
 first_name|string|not null
 last_name|string|not null
