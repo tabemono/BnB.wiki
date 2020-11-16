@@ -1,4 +1,4 @@
-### mockBNB
+### BnB ~~Bikes and Bikers
 
 mockBNB is airBnb clone that allows users to rent our their bikes/motorcycles to other users. 
 
