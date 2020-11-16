@@ -58,6 +58,7 @@ Column Name|Data Type|Details
 id|integer|not null, primary key
 author_id|string|not null, indexed, foreign key
 body|string|not null
+spot_id|integer|not null, indexed, foreign key
 created_at|datetime|not null
 updated_at|datetime|not null
 
