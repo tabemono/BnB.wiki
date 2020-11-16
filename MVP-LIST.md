@@ -14,8 +14,8 @@ mockBNB is airBnb clone that allows users to rent our their bikes/motorcycles to
 ### reservations/bookings
 -users can reserve/book spots
 
-### spot search
--Google map API 
+### Searching
+-able to search for spots and  have a google map api to show spots
 
 ### reviews
 -users can leave reviews
