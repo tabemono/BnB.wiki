@@ -1,6 +1,6 @@
-### MVP LIST
+### mockBNB
 
-mockBNB is airBnb clone that allows users to rent our their homes as stays to other users. This is subject to change as I do not have an alternative sound idea yet!
+mockBNB is airBnb clone that allows users to rent our their bikes/motorcycles to other users. 
 
 
 ### User authentication
