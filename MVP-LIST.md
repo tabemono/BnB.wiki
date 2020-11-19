@@ -7,8 +7,8 @@ BnB is airBnb clone that allows users to rent our their bikes/motorcycles to oth
 -log in / signup
 -demo  login
 
-### Bikes
--logged in users can rent Bikes/post their bike
+### Rides
+-logged in users can rent Bikes/post their ride
 -users can view Bikes
 
 ### reservations/bookings
