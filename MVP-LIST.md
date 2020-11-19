@@ -1,21 +1,21 @@
 ### BnB ~~Bikes and Bikers
 
-mockBNB is airBnb clone that allows users to rent our their bikes/motorcycles to other users. 
+BnB is airBnb clone that allows users to rent our their bikes/motorcycles to other users. 
 
 
 ### User authentication
 -log in / signup
 -demo  login
 
-### spots
--logged in users can host spots/create
--users can view spots
+### Bikes
+-logged in users can rent Bikes/post their bike
+-users can view Bikes
 
 ### reservations/bookings
--users can reserve/book spots
+-users can reserve/book bikes
 
 ### Searching
--able to search for spots and  have a google map api to show spots
+-able to search for bikes and  have a google map api to show spots
 
 ### reviews
 -users can leave reviews
