@@ -13,9 +13,9 @@
 * DELETE /api/session - log out
 
 ***
-## SPOTS/NAME MIGHT CHANGE
-* GET /api/spots - returns list of spots
-* GET /api/spots/:id - returns spot page
+## RIDES
+* GET /api/rides - returns list of spots
+* GET /api/rides/:id - returns spot page
 
 ***
 ## BOOKINGS/RESERVATIONS
@@ -28,5 +28,5 @@
 
 ***
 ## REVIEWS
-* GET /api/spots/:spot_id/reviews - returns reviews of spot
-* POST /api/spots/:spot_id - creates review
+* GET /api/rides/:ride_id/reviews - returns reviews of ride
+* POST /api/rides/:ride_id - creates review
