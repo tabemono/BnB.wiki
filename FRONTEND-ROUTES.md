@@ -15,6 +15,6 @@
 * /users/:id  user show page/profile
 * /rides list of bikes show page
 * /rides/:id  specific bike show
-* /user/:id/spot/new create bike
+* /user/:id/ride/new create bike
 
 
