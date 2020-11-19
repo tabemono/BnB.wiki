@@ -15,7 +15,7 @@ created_at|datetime|not null
 updated_at|datetime|not null
 * indexes on emails and session tokens and uniqueness
 
-### Spots
+### Rides
 ***
 Column Name|Data Type|Details
 -----------|---------|-------
@@ -23,13 +23,14 @@ id|integer|not null, primary key
 spot_name|string|not null
 price|float|not null
 description|text| not null
+borough|string|not null
 location|string|not null
-host_id|integer|foreign key, indexed, not null
+owner_id|integer|foreign key, indexed, not null
 created_at|datetime|not null
 updated_at|datetime|not null
 
-*host_id will reference the user who is the host
-*index on host id are also unique
+*owner_id will reference the user who is the host
+*index on owner id are also unique
 
 ### Bookings/reservations
 
@@ -58,7 +59,7 @@ Column Name|Data Type|Details
 id|integer|not null, primary key
 author_id|string|not null, indexed, foreign key
 body|string|not null
-spot_id|integer|not null, indexed, foreign key
+ride_id|integer|not null, indexed, foreign key
 created_at|datetime|not null
 updated_at|datetime|not null
 
