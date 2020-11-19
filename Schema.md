@@ -20,8 +20,10 @@ updated_at|datetime|not null
 Column Name|Data Type|Details
 -----------|---------|-------
 id|integer|not null, primary key
-ride_name|string|not null
+model|string|not null
+brand|string|not null
 price|float|not null
+style|string|not null
 description|text| not null
 borough|string|not null
 location|string|not null
