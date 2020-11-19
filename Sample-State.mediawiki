@@ -1,59 +1,59 @@
  entities: {
-    Spots: {
+    Rides: {
       1: {
         id: 1,
         price: 110,
-        description: "Murray Hill East Suites",
+        description: "Yamaha R6 for the twisty / track riders",
         location: "149 E 39th St, New York, NY 10016",
-        city: New York,
+        Borough: Manhattan
         country: USA,
-        hostId: 7,
+        ownerId: 7,
       },
       5: {
         id: 5, 
         price: 125,
-        description: "Luxurious stay at Murray Hill,
+        description: "Triumph Bonnetville,
         location: "3222 E 39th St, New York, NY 10016",
-        city: New York,
+        Borough: Manhattan,
         country: USA,
-        hostId: 8
+        rideId: 8
        }
      },
       users: {
       3: {
         id: 3,
-        name: "Jasmine Lok",
+        firstname: "Jasmine Lok",
         email: "j.lok@gmail.com",
-        spotIds: [1,4]       
+        rideIds: [1,4]       
       },
       17: {
         id: 17,
-        name: "Tahmina Statham",
+        firstname: "Tahmina Statham",
         email: "tsatham@aol.com",
-        spotIds: [3]
+        rideIds: [3]
        },
  Bookings: {
       2: {
-        checkIn: 04/10/2020,
-        checkOut: 04/17/2020,
-        spotId: 1,
-        guestId: 3
+        rentedIn: 04/10/2020,
+        checkedOut: 04/17/2020,
+        rideId: 1,
+        bookerId: 3
       },
       3: {
-        checkIn: 11/20/2020,
+        rentedIn: 11/20/2020,
         checkOut: 12/04/2020,
-        spotId: 5,
-        guestId: 22
+        rideId: 5,
+        renterId: 22
       },
  Reviews: {
       7: {
-        spotId: 1,
+        rideId: 1,
         authorId: 3,
         rating: 4,
-        body: "Great spot"
+        body: "Great bike"
       },
       9: {
-        spotId: 5,
+        rideId: 5,
         rating: 5,
         authorId: 17,
         body: "Very nice and modern"
